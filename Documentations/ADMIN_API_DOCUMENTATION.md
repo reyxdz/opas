@@ -1,7 +1,7 @@
 # 📚 OPAS Admin Panel - API Documentation
 
 **Version**: 1.0  
-**Last Updated**: November 23, 2025  
+**Last Updated**: On November 23, 2025  
 **Status**: Phase 3.5 - Phase A Documentation  
 
 ---
