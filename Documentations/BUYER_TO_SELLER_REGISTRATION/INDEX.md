@@ -3,7 +3,7 @@
 📁 Folder Structure
 ═══════════════════════════════════════════════════════════
 
-BUYER_TO_SELLER_REGISTRATION/
+THE_BUYER_TO_SELLER_REGISTRATION/
 │
 ├── 📄 README.md (Master Overview - 400+ lines)
 │   └── Complete system architecture and quick start guide
